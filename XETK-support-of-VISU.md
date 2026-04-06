@@ -1,4 +1,3 @@
-# XETK support of VISU 
 <p>This page describes the required steps to establish communication between VISU and an ETAS XETK.</p>
 <p>In general, an XETK communicates in a proprietary way and therefore can only be used correctly with ETAS tools.</p>
 
