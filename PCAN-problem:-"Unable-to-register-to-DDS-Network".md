@@ -12,4 +12,4 @@ When **PEAK-system USB CAN device** is used in **VISU** or **Flasher**, you may 
 Issue happens when **PCAN USB 5.0** or **5.1** driver is installed. 
 
 ### Fix:
-This issue is fixed by PEAK system. Use **PCAN USB 5.1.1** or above. PCAN USB 5.2 is tested and works good.
+This issue is fixed by PEAK system. Use **PCAN USB 5.1.1** or above. PCAN USB 5.1.2 is tested and works good.
