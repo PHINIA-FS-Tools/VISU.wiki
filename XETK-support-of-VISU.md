@@ -74,7 +74,7 @@ In addition, the XCP_ON_TCP_IP (or XCP_ON_UDP_IP) block must be added into A2L f
 * Refresh the hardware-list, and see the XETK device listed.<br />
   <img width="374" alt="image" src="https://github.com/user-attachments/assets/8cd085d5-142b-4e92-b663-242d40d397bb" />
 
-* Import A2L file (supports successful proprietary ETK communication using INCA). The settings extracted from the A2L will be displayed as temporary XCT project.
+* "File" --> "A2L File Handling" --> "Import A2L file". The imported A2L must support successful proprietary ETK communication using INCA. The settings extracted from the A2L will be displayed as temporary XCT project in a new tab.
 * Click "Edit"->"Convert project to fixed configuration" from menu.<br />
   <img width="356" alt="image" src="https://github.com/user-attachments/assets/0c5e782e-fe26-453e-a633-48b7471b6713" />
 
@@ -82,13 +82,17 @@ In addition, the XCP_ON_TCP_IP (or XCP_ON_UDP_IP) block must be added into A2L f
   <img width="492" height="464" alt="image" src="https://github.com/user-attachments/assets/10f14f9a-deda-4e20-999b-b42da0f2f3b9" />
 
 * Add "XCP on Ethernet" definition into A2L file.<br />
-  ---Skip this part if your A2L file already has XCP on Ethernet (TCP/UDP IP) definition.---<br />
-  Your A2L file may have definitions like XCP on CAN, XCP on CAN-FD etc. However, XETK connection is done via XCP on TCP IP or XCP on UDP IP (shortly XCP on Ethernet).<br />
-  <img width="600" src="https://github.com/user-attachments/assets/7d490ecd-ba9b-4bae-a329-0a8736bcb105" />
+  ⚠️ Skip this part if your A2L file already has XCP on Ethernet (TCP/UDP IP) definition. <br />
+  * "File" --> "A2L File Handling" --> "Generate A2L file..." <br />
+    <img width="488" height="403" alt="image" src="https://github.com/user-attachments/assets/c7c42833-9229-470b-b6d1-94e15f455dbd" />
 
-  XCT tool generates a partial A2L. Only XCP on Ethernet definition is necessary for VISU. Find that definition, then insert into the original A2L file.<br>
-  <img width="571"  alt="image" src="https://github.com/user-attachments/assets/05ca8e77-e49a-479c-af49-cdb09471c34c" /><br>
-  _This is not a valid block. It is shortened._
+  * Find the block to copy inside the generated A2L file. <br />   
+    <img width="733" height="277" alt="image" src="https://github.com/user-attachments/assets/f6a831d6-d6bc-43ae-a5b9-2db72690c599" />
+
+  * Copy that block to the original A2L file (into the MODULE section). <br />
+    <img width="428" height="174" alt="image" src="https://github.com/user-attachments/assets/bb0e4867-3414-4fab-ab25-b182df3bef2b" />
+
+  When the target A2L is loaded in VISU, you'll be able to see **XCP on TCP-IP** option after copying the above block.
 
 ## XETK connection in VISU
 Load the A2L in VISU, and select the appropriate XCP protocol:
